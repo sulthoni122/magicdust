@@ -1,7 +1,6 @@
 <?php
 
 return [
-
     /*
     |--------------------------------------------------------------------------
     | View Storage Paths
@@ -28,6 +27,11 @@ return [
     |
     */
 
-    'compiled' => '/app/storage/framework/views',
+    // Use an env override, but fall back to a path computed from project root
+    // to avoid relying on helpers that might not be available during config:cache
+    'compiled' => env(
+        'VIEW_COMPILED_PATH',
+        /* project-root */ dirname(__DIR__) . '/storage/framework/views'
+    ),
 
 ];
