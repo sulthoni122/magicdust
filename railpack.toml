@@ -1,0 +1,8 @@
+[variables]
+PYTHON = "python3"
+
+[phases.setup]
+cmds = ["ln -sf $(which python3) /usr/local/bin/python", "ln -sf $(which python3) /usr/local/bin/python2"]
+
+[phases.build]
+cmds = ["export PYTHON=python3"]
