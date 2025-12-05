@@ -28,6 +28,6 @@ return [
     |
     */
 
-    'compiled' => storage_path('framework/views'),
+    'compiled' => '/app/storage/framework/views',
 
 ];
